@@ -1,38 +1,56 @@
-.App {
-  text-align: center;
-}
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;900&display=swap');
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+a{
+  text-decoration: none;
+  color: #000;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.name{
+  font-family: 'Inconsolata', monospace;
+  font-weight: 900;
+  font-size: x-large;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.topbar{
+  position: fixed;
   display: flex;
-  flex-direction: column;
+  width: calc(100vw - 32px - 32px);
+  justify-content: space-between;
+  padding: 32px 32px 0px 32px;
+}
+.topbarPlaceHolder{
+  display: flex;
+  justify-content: space-between;
+  padding: 32px 32px 0px 32px;
+  visibility: hidden;
+}
+.menu{
+  display:flex;
   align-items: center;
+}
+.menuImage{
+  max-width: 22px;
+  height: auto;
+}
+.menuItemImage{
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
 }
-
-.App-link {
-  color: #61dafb;
+.menuItem{
+  position: relative;
+  text-align: center;
+  margin: 0px 10px 0px 10px;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.namedItem{
+  height: min-content;
+  font-family: 'Inconsolata', monospace;
+  text-align: center;
+  color: black;
+  background-color: rgba(255, 255, 255, 0.4);
+  padding: 4px 15px 5px 15px;
+  border-radius: 3px;
+  font-size: small;
+}
+.selectedItem{
+  background-color: rgba(255, 255, 255, 0.8);
+  text-decoration: underline;
 }
