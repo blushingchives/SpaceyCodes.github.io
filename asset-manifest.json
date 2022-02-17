@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/static/css/main.e2601f9f.css",
-    "main.js": "/static/js/main.cfffd5e5.js",
-    "static/js/787.28cb0dcd.chunk.js": "/static/js/787.28cb0dcd.chunk.js",
-    "static/media/face.png": "/static/media/face.f5ee8717e439c6fb981b.png",
-    "index.html": "/index.html",
-    "main.e2601f9f.css.map": "/static/css/main.e2601f9f.css.map",
-    "main.cfffd5e5.js.map": "/static/js/main.cfffd5e5.js.map",
-    "787.28cb0dcd.chunk.js.map": "/static/js/787.28cb0dcd.chunk.js.map"
+    "main.css": "https://dsomething.cloudfront.net/static/css/main.0a70ca83.css",
+    "main.js": "https://dsomething.cloudfront.net/static/js/main.53508cf6.js",
+    "static/js/787.28cb0dcd.chunk.js": "https://dsomething.cloudfront.net/static/js/787.28cb0dcd.chunk.js",
+    "static/media/face.png": "https://dsomething.cloudfront.net/static/media/face.f5ee8717e439c6fb981b.png",
+    "index.html": "https://dsomething.cloudfront.net/index.html",
+    "main.0a70ca83.css.map": "https://dsomething.cloudfront.net/static/css/main.0a70ca83.css.map",
+    "main.53508cf6.js.map": "https://dsomething.cloudfront.net/static/js/main.53508cf6.js.map",
+    "787.28cb0dcd.chunk.js.map": "https://dsomething.cloudfront.net/static/js/787.28cb0dcd.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e2601f9f.css",
-    "static/js/main.cfffd5e5.js"
+    "static/css/main.0a70ca83.css",
+    "static/js/main.53508cf6.js"
   ]
 }
