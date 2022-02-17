@@ -12,7 +12,6 @@
     transform: translate(10%, -50%);
     background-image: url("../public/face.png");
     background-size: cover;
-    z-index: 10;
 }
 .contentBlock{
     position: relative;
@@ -74,6 +73,7 @@
     }
     .lottieImage{
         background-image: none;
+        visibility: hidden;
     }
 }
 @media (max-width: 800px) {
@@ -85,6 +85,9 @@
     }
 }
 @media (max-width: 700px) {
+    .aboutOuterWrapper{
+        margin-top: 15vh;
+    }
     .title{
         font-size: 30px;
     }
@@ -93,6 +96,9 @@
     }
 }
 @media (max-width: 600px) {
+    .aboutOuterWrapper{
+        margin-top: 10vh;
+    }
     .title{
         font-size: 23px;
     }

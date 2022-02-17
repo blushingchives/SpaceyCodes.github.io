@@ -63,10 +63,21 @@
     background-color: #e7e7e7;
     margin-bottom: 10px;
 }
+.projectNavItem>*{
+    pointer-events: none;
+}
 .projectNavItem:hover{
+    transition: 0.3s;
     cursor: pointer;
     background-color: black;
 }
+.projectNavItem:hover .projectNavTitle{
+    color: white;
+}
+.selectedProjectNavItem{
+    background-color: black;
+}
+
 .projectNavThumbNail{
     width: 75px;
     height: auto;
@@ -85,7 +96,11 @@
 .projectNavTitle{
     margin-top: 5px;
     font-family: 'Inconsolata', monospace;
+    color: black;
     font-size: medium;
+}
+.selectedProjectNavTitle{
+    color: white;
 }
 .projectNavPlaceHolder{
     width: 25vw;
@@ -97,10 +112,6 @@
     text-overflow: clip;
     flex: 1;
     font-family: 'Inconsolata', monospace;
-    padding-top: 10px;
     border-top: 1px solid #b8b8b8;
     margin-bottom: 100px;
-}
-.projectDescriptionContent{
-    margin-bottom: 50px;
 }

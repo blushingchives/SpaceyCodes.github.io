@@ -1,0 +1,22 @@
+.projectDescriptionTitle{
+    font-family: 'Inconsolata', monospace;
+    font-size: xx-large;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.projectDescriptionStack{
+    width: 80%;
+    margin-bottom: 20px;
+}
+.projectDescriptionLinks{
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.projectDescriptionLinkItem:hover{
+    text-decoration: underline;
+}
+
+.projectDescriptionContent{
+    margin-bottom: 50px;
+}
