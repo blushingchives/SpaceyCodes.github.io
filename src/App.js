@@ -1,13 +1,13 @@
 import "./App.css";
 import About from "./About";
 import Projects from "./Projects";
+import Home from "./Home";
 import React from "react";
 import { Routes, Route } from "react-router-dom";
-import TopNavBar from "./Components/TopNavBar";
 
 function App() {
   document.title = "Wen Kang";
-
+  window.firstVisit = true;
   return (
     <div className="App">
       <Routes>
@@ -17,14 +17,6 @@ function App() {
       </Routes>
     </div>
 
-  );
-}
-function Home() {
-  return (
-    <div>
-      <TopNavBar path="home"></TopNavBar>
-      <h2>Home</h2>
-    </div>
   );
 }
 export default App;

@@ -35,8 +35,10 @@
 .projectBottom{
     position: relative;
     display: flex;
+    flex-direction: col;
     flex-grow: 1;
 }
+
 .projectNav{
     background-color: rgba(0,0,0,0);
     padding-top: 10px;
@@ -114,4 +116,33 @@
     font-family: 'Inconsolata', monospace;
     border-top: 1px solid #b8b8b8;
     margin-bottom: 100px;
+}
+
+@media (max-width: 1000px) {
+    .projectBottom{
+        flex-direction: column;
+    }
+    .projectTitle{
+        display: none;
+    }
+    .projectTitlePlaceHolder{
+        display: none;
+    }
+    .projectNav{
+        border: none;
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        height: min-content;
+        left: 0px;
+        bottom: 0px;
+        background-color: aliceblue;
+    }
+    .projectNavItem{
+        margin-right: 10px;
+        padding-right: 20vw;
+    }
+    .projectNavPlaceHolder{
+        display: none;
+    }
 }

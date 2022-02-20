@@ -24,8 +24,13 @@ class Projects extends Component {
         }
         this.setState(newState);
     }
-
+    scrollFunction = (event) => {
+        console.log("scrolling")
+        event.target.scrollLeft += event.deltaY;
+    }
     render() {
+        window.removeEventListener("webkitAnimationEnd", callfunction);
+        function callfunction() { }
         window.scrollTo(0, 0);
         return (
             <div>
@@ -43,7 +48,7 @@ class Projects extends Component {
                         </div>
                     </div>
                     <div className="projectBottom">
-                        <div className="projectNav">
+                        <div className="projectNav" onScroll={this.scrollFunction}>
                             {Posts.Posts.map((item, index) => {
                                 if (index == 0) { var classN = "projectNavItem selectedProjectNavItem"; var classB = "projectNavTitle selectedProjectNavTitle" } else { var classN = "projectNavItem"; classB = "projectNavTitle" }
                                 return (
