@@ -11,7 +11,7 @@ var Posts = [
         content: [
             {
                 type: "subtitle",
-                cont: `1. Cryptocurrency wallet (Current)`
+                cont: `1. Cryptocurrency wallet (Currentc)`
             },
             {
                 type: "subtitle",
