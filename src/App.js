@@ -3,7 +3,7 @@ import About from "./About";
 import Projects from "./Projects";
 import Home from "./Home";
 import React from "react";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router-dom";
 
 function App() {
   document.title = "Wen Kang";
@@ -14,6 +14,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="about" element={<About />} />
         <Route path="projects" element={<Projects />} />
+        <Route path="*" element={<Navigate replace to="/" />} />
       </Routes>
     </div>
 
