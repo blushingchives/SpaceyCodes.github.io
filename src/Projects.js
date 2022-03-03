@@ -24,10 +24,6 @@ class Projects extends Component {
         }
         this.setState(newState);
     }
-    scrollFunction = (event) => {
-        console.log("scrolling")
-        event.target.scrollLeft += event.deltaY;
-    }
     render() {
         window.removeEventListener("webkitAnimationEnd", callfunction);
         function callfunction() { }
