@@ -22,10 +22,10 @@ function TopNavBar(prop) {
                     <Link to="/" className={"menuItem namedItem " + classA} id='home'>Home</Link>
                     <Link to="/about" className={"menuItem namedItem " + classB} id='about'>About</Link>
                     <Link to='/projects' className={"menuItem namedItem " + classC} id='project'>Project</Link>
-                    <a href="https://github.com/SpaceyCodes" target={"_blank"} className="menuItem menuItemImage">
+                    <a href="https://www.linkedin.com/in/leewenkang/" target={"_blank"} className="menuItem menuItemImage">
                         <img className="menuImage" src="GitHub.png"></img>
                     </a>
-                    <a href="https://www.linkedin.com/in/leewenkang/" target={"_blank"} className="menuItem menuItemImage">
+                    <a href="https://github.com/SpaceyCodes" target={"_blank"} className="menuItem menuItemImage">
                         <img className="menuImage" src="LinkedIn2.png"></img>
                     </a>
                 </span>
