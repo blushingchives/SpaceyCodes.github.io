@@ -1,12 +1,14 @@
-.projectsOuterWrapper{
+.projectsOuterWrapper {
     width: 85%;
     margin: auto;
     margin-top: 10vh;
 }
-.projectTop{
+
+.projectTop {
     display: flex;
 }
-.projectTitle{
+
+.projectTitle {
     position: fixed;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 900;
@@ -15,7 +17,8 @@
     width: 25vw;
     margin-right: 50px;
 }
-.projectTitlePlaceHolder{
+
+.projectTitlePlaceHolder {
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 900;
     font-size: 40px;
@@ -24,7 +27,8 @@
     margin-bottom: 10px;
     color: rgba(0, 0, 0, 0);
 }
-.projectContent{
+
+.projectContent {
     font-family: 'Inconsolata', monospace;
     flex: auto;
     align-self: flex-end;
@@ -32,15 +36,15 @@
 }
 
 
-.projectBottom{
+.projectBottom {
     position: relative;
     display: flex;
     flex-direction: col;
     flex-grow: 1;
 }
 
-.projectNav{
-    background-color: rgba(0,0,0,0);
+.projectNav {
+    background-color: rgba(0, 0, 0, 0);
     padding-top: 10px;
     border-top: 1px solid #b8b8b8;
     border-radius: 2px;
@@ -49,14 +53,19 @@
     width: 25vw;
     height: 70vh;
 }
+
 .projectNav::-webkit-scrollbar {
     display: none;
 }
+
 .projectNav {
-    -ms-overflow-style: none;  /* IE and Edge */
-    scrollbar-width: none;  /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
 }
-.projectNavItem{
+
+.projectNavItem {
     position: relative;
     display: flex;
     align-items: center;
@@ -65,52 +74,63 @@
     background-color: #e7e7e7;
     margin-bottom: 10px;
 }
-.projectNavItem>*{
+
+.projectNavItem>* {
     pointer-events: none;
 }
-.projectNavItem:hover{
+
+.projectNavItem:hover {
     transition: 0.3s;
     cursor: pointer;
     background-color: black;
 }
-.projectNavItem:hover .projectNavTitle{
+
+.projectNavItem:hover .projectNavTitle {
     color: white;
 }
-.selectedProjectNavItem{
+
+.selectedProjectNavItem {
     background-color: black;
 }
 
-.projectNavThumbNail{
+.projectNavThumbNail {
+    object-fit: cover;
     width: 75px;
     height: auto;
     border-radius: 3px;
     margin-right: 10px;
 }
-.projectNavTextContent{
+
+.projectNavTextContent {
     font-size: smaller;
     align-self: flex-end;
     color: grey;
 }
-.projectNavType{
+
+.projectNavType {
     font-family: 'Inconsolata', monospace;
     margin-right: 10px;
 }
-.projectNavTitle{
+
+.projectNavTitle {
     margin-top: 5px;
     font-family: 'Inconsolata', monospace;
     color: black;
     font-size: medium;
 }
-.selectedProjectNavTitle{
+
+.selectedProjectNavTitle {
     color: white;
 }
-.projectNavPlaceHolder{
+
+.projectNavPlaceHolder {
     width: 25vw;
     margin-right: 50px;
     padding-top: 10px;
     border-top: 1px solid rgba(0, 0, 0, 0);
 }
-.projectDescription{
+
+.projectDescription {
     text-overflow: clip;
     flex: 1;
     font-family: 'Inconsolata', monospace;
@@ -119,16 +139,19 @@
 }
 
 @media (max-width: 1000px) {
-    .projectBottom{
+    .projectBottom {
         flex-direction: column;
     }
-    .projectTitle{
+
+    .projectTitle {
         display: none;
     }
-    .projectTitlePlaceHolder{
+
+    .projectTitlePlaceHolder {
         display: none;
     }
-    .projectNav{
+
+    .projectNav {
         border: none;
         display: flex;
         flex-direction: row;
@@ -138,11 +161,13 @@
         bottom: 0px;
         background-color: aliceblue;
     }
-    .projectNavItem{
+
+    .projectNavItem {
         margin-right: 10px;
         padding-right: 20vw;
     }
-    .projectNavPlaceHolder{
+
+    .projectNavPlaceHolder {
         display: none;
     }
 }

@@ -8,7 +8,8 @@ function Home() {
     var classA = "homeTitle1";
     var classB = "homeTitle2 removeBorder";
     var classC = "homeTitle3 removeBorder";
-    var classD = "homeTitlePlaceHolder";
+    var classD = "homeTitle4 removeBorder";
+    var classE = "homeTitlePlaceHolder";
     console.log("final: ", window.firstVisit)
     // if (window.firstVisit) {
     //     console.log("finalT: ", window.firstVisit)
@@ -26,7 +27,7 @@ function Home() {
 
     function callfunction(event) {
         console.log("start" + counter)
-        if (counter == 3) {
+        if (counter == 4) {
             window.removeEventListener("webkitAnimationEnd", callfunction);
             document.getElementsByClassName("homeTitle" + counter)[0].classList.add("finalState");
             counter = 1;
@@ -50,8 +51,10 @@ function Home() {
                 <div className="homeTitle"><div className={classA}>// Aspiring Programmer</div></div>
                 <div>&nbsp;</div>
                 <div className="homeTitle"><div className={classB}>// Student at Ngee Ann Polytechnic</div></div>
-                <div className={classD}>// Student at Ngee Ann Polytechnic</div>
-                <div className="homeTitle"><div className={classC}>// Blockchain Enthusiast</div></div>
+                <div className={classE}>// Student at Ngee Ann Polytechnic</div>
+                <div className="homeTitle"><div className={classC}>// Freelance data analyst</div></div>
+                <div>&nbsp;</div>
+                <div className="homeTitle"><div className={classD}>// Web3 Enthusiast</div></div>
             </div>
         </div>
     );

@@ -514,7 +514,7 @@ var Posts = [
         date: "8/10/2021",
         by: "Wen Kang",
         stack: "Flask, Python, Heroku, FaunaDB",
-        img: "telegram-bot.png",
+        img: "telegram-bot2.png",
         linkName: ["Chat bot", "Video Demonstration"],
         linkUrl: ["https://t.me/TestingBot123321Bot", "https://www.youtube.com/watch?v=ASjI1eDL0-s"],
         content: [
@@ -596,7 +596,7 @@ var Posts = [
         date: "19/2/2021",
         by: "Wen Kang, Keerthana",
         stack: "Javascript, Firebase, OpenTrivia Database",
-        img: "luminateicon.png",
+        img: "luminateicon2.png",
         linkName: ["Github", "Website"],
         linkUrl: ["https://github.com/NPLeeWenKang/ID-Asgn3-GP4", "https://npleewenkang.github.io/ID-Asgn3-GP4/"],
         content: [
