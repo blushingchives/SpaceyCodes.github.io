@@ -1,5 +1,5 @@
 import { Routes, Route, Link, useLocation } from "react-router-dom";
-
+import "./TopNavBar.css";
 function TopNavBar(prop) {
     var classA = "";
     var classB = "";
