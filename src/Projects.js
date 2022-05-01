@@ -25,9 +25,8 @@ class Projects extends Component {
         this.setState(newState);
     }
     render() {
-        window.removeEventListener("webkitAnimationEnd", callfunction);
-        function callfunction() { }
         window.scrollTo(0, 0);
+        document.title = "Wen Kang | Projects"
         return (
             <div>
                 <TopNavBar path="projects"></TopNavBar>

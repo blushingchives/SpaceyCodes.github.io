@@ -1,8 +1,13 @@
 import "./About.css"
 import "./App.css";
 import TopNavBar from "./Components/TopNavBar"
+import { useEffect } from "react";
+
 function About() {
     window.scrollTo(0, 0);
+    useEffect(() => {
+        document.title = "Wen Kang | About"
+    }, [])
     return (
         <div>
             <TopNavBar path="about"></TopNavBar>

@@ -38,6 +38,8 @@ function Home() {
         document.getElementsByClassName("homeTitle" + counter)[0].classList.remove("removeBorder");
     }
     useEffect(() => {
+        document.title = "Wen Kang"
+
         window.addEventListener("webkitAnimationEnd", callfunction);
 
         return (() => {
