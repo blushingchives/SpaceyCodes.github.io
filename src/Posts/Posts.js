@@ -11,15 +11,7 @@ var Posts = [
         content: [
             {
                 type: "subtitle",
-                cont: `1. Non-custodial crypto-currency wallet (Current)`
-            },
-            {
-                type: "subtitle",
-                cont: `2. Arbitrage bot`
-            },
-            {
-                type: "subtitle",
-                cont: `3. Decentralised Crypto Exchange`
+                cont: `1. CosmWasm Smart Contract (Rust)`
             },
         ]
     },
@@ -702,5 +694,5 @@ var Posts = [
             },
         ]
     },
-]
+];
 module.exports = { Posts };

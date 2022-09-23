@@ -1,13 +1,13 @@
-import "./About.css"
+import "./About.css";
 import "./App.css";
-import TopNavBar from "./Components/TopNavBar"
+import TopNavBar from "./Components/TopNavBar";
 import { useEffect } from "react";
 
 function About() {
     window.scrollTo(0, 0);
     useEffect(() => {
-        document.title = "Wen Kang | About"
-    }, [])
+        document.title = "Wen Kang | About";
+    }, []);
     return (
         <div>
             <TopNavBar path="about"></TopNavBar>
@@ -80,6 +80,7 @@ function About() {
                             2021
                         </div>
                         <ul className="bullet">
+                            <li> Director's List, October Semester</li>
                             <li>Edusave Certificate of Academic Achievement 2021</li>
                             <li> Director's List, April Semester</li>
                         </ul>

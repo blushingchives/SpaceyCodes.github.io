@@ -4,13 +4,13 @@ import "./Home.css";
 
 function Home() {
     var counter = 1;
-    console.log("New Page" + counter)
+    console.log("New Page" + counter);
     var classA = "homeTitle1";
     var classB = "homeTitle2 removeBorder";
     var classC = "homeTitle3 removeBorder";
     var classD = "homeTitle4 removeBorder";
     var classE = "homeTitlePlaceHolder";
-    console.log("final: ", window.firstVisit)
+    console.log("final: ", window.firstVisit);
     // if (window.firstVisit) {
     //     console.log("finalT: ", window.firstVisit)
     //     console.log("finalT: ", classA)
@@ -26,8 +26,8 @@ function Home() {
     // }
 
     function callfunction(event) {
-        console.log("start" + counter)
-        if (counter == 4) {
+        console.log("start" + counter);
+        if (counter == 3) {
             window.removeEventListener("webkitAnimationEnd", callfunction);
             document.getElementsByClassName("homeTitle" + counter)[0].classList.add("finalState");
             counter = 1;
@@ -38,14 +38,14 @@ function Home() {
         document.getElementsByClassName("homeTitle" + counter)[0].classList.remove("removeBorder");
     }
     useEffect(() => {
-        document.title = "Wen Kang"
+        document.title = "Wen Kang";
 
         window.addEventListener("webkitAnimationEnd", callfunction);
 
         return (() => {
             window.removeEventListener("webkitAnimationEnd", callfunction);
-        })
-    }, [])
+        });
+    }, []);
     return (
         <div>
             <TopNavBar path="home"></TopNavBar>
@@ -55,8 +55,8 @@ function Home() {
                 <div className="homeTitle"><div className={classB}>// Student at Ngee Ann Polytechnic</div></div>
                 <div className={classE}>// Student at Ngee Ann Polytechnic</div>
                 <div className="homeTitle"><div className={classC}>// Freelance data analyst</div></div>
-                <div>&nbsp;</div>
-                <div className="homeTitle"><div className={classD}>// Web3 Enthusiast</div></div>
+                {/* <div>&nbsp;</div>
+                <div className="homeTitle"><div className={classD}>// Web3 Enthusiast</div></div> */}
             </div>
         </div>
     );
