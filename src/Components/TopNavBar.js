@@ -22,7 +22,7 @@ function TopNavBar(prop) {
                     <Link to="/" className={"menuItem namedItem " + classA} id='home'>Home</Link>
                     <Link to="/about" className={"menuItem namedItem " + classB} id='about'>About</Link>
                     <Link to='/projects' className={"menuItem namedItem " + classC} id='project'>Project</Link>
-                    <a href="https://github.com/SpaceyCodes" target={"_blank"} className="menuItem menuItemImage">
+                    <a href="" target={"_blank"} className="menuItem menuItemImage" style={{ pointerEvents: "none" }}>
                         <img className="menuImage" src="GitHub.png"></img>
                     </a>
                     <a href="https://www.linkedin.com/in/leewenkang/" target={"_blank"} className="menuItem menuItemImage">
@@ -38,7 +38,7 @@ function TopNavBar(prop) {
                     <Link to="/" className="menuItem namedItem selectedItem" id='home'>Home</Link>
                     <Link to="/about" className="menuItem namedItem" id='about'>About</Link>
                     <Link to='/projects' className="menuItem namedItem" id='project'>Project</Link>
-                    <a href="https://github.com/SpaceyCodes" target={"_blank"} className="menuItem menuItemImage">
+                    <a href="" target={"_blank"} className="menuItem menuItemImage" style={{ pointerEvents: "none" }}>
                         <img className="menuImage" src="GitHub.png"></img>
                     </a>
                     <a href="https://www.linkedin.com/in/leewenkang/" target={"_blank"} className="menuItem menuItemImage">

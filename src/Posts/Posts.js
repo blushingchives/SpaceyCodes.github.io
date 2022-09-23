@@ -18,7 +18,7 @@ var Posts = [
     {
         title: "PFD Project (OCBC)",
         type: "School",
-        date: "13/4/2022",
+        date: "13/2/2022",
         by: "Wen Kang, Keerthana, Jin Yang, Yun Cong, Tung Xuan",
         stack: "Android (Java) | Flask | Python | Firebase | Azure WebApp | Azure PostgreSQL Database | Discord Bot API | Twillio API | Telegram Bot API | Retool",
         img: "OCBC_hackathon.png",
