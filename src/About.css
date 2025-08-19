@@ -1,129 +1,201 @@
+* {
+  scroll-behavior: smooth;
+}
+#education {
+  scroll-margin-top: 100px;
+}
+#work {
+  scroll-margin-top: 100px;
+}
 .aboutOuterWrapper {
-    width: 85%;
-    margin: auto;
-    margin-top: 20vh;
+  width: 85%;
+  margin: auto;
+  margin-top: 20vh;
 }
 
 .lottieImage {
-    position: absolute;
-    width: 25vw;
-    height: 25vw;
-    top: 50%;
-    right: 10%;
-    transform: translate(10%, -50%);
-    background-image: url("../public/face.png");
-    background-size: cover;
+  position: absolute;
+  width: 25vw;
+  height: 25vw;
+  top: 50%;
+  right: 10%;
+  transform: translate(10%, -50%);
+  background-image: url("../public/face.png");
+  background-size: cover;
 }
 
 .contentBlock {
-    position: relative;
-    margin-bottom: 25vh;
+  position: relative;
+  margin-bottom: 25vh;
 }
 
 .title {
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 900;
-    font-size: 40px;
-    margin-bottom: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  font-size: 40px;
+  margin-bottom: 20px;
 }
 
 .titleSlash {
-    color: grey;
+  color: grey;
 }
 
 .content {
-    font-family: 'Inconsolata', monospace;
-    font-size: large;
-    line-height: 30px;
-    width: 45%;
-    margin-bottom: 20px;
+  font-family: "Inconsolata", monospace;
+  font-size: large;
+  line-height: 30px;
+  width: 45%;
+  margin-bottom: 20px;
+}
+.contentQuickLinks {
+  display: flex;
+  align-items: center;
+  justify-content: start;
 }
 
+.contentQuickLinks > span {
+  margin-right: 18px;
+}
+.contentQuickLink {
+  cursor: pointer;
+  text-decoration: underline;
+}
 .educationBlock {
-    display: flex;
-    align-items: center;
-    padding: 10px;
-    margin-bottom: 20px;
-    border-radius: 10px;
-    width: 48%;
-    background-color: #E7E7E7;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  width: 48%;
+  background-color: #e7e7e7;
 }
 
 .educationImage {
-    width: 100px;
-    height: auto;
-    display: inline;
+  width: 100px;
+  height: auto;
+  display: inline;
 }
 
 .year {
-    font-family: 'Inconsolata', monospace;
-    font-size: x-large;
-    font-weight: 900;
+  font-family: "Inconsolata", monospace;
+  font-size: x-large;
+  font-weight: 900;
 }
 
 .educationDesciption {
-    font-family: 'Inconsolata', monospace;
-    font-size: medium;
+  font-family: "Inconsolata", monospace;
+  font-size: medium;
+}
+.educationBlock .bullet {
+  margin-bottom: 0px;
 }
 
 .bullet {
-    font-family: 'Inconsolata', monospace;
-    list-style-type: circle;
-    font-size: medium;
-    margin: 0;
-    padding-left: 20px;
-    margin-bottom: 25px;
+  font-family: "Inconsolata", monospace;
+  list-style-type: circle;
+  font-size: medium;
+  margin: 0;
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+.workBlock {
+  font-family: "Inconsolata", monospace;
+  display: flex;
+  justify-content: start;
+  margin-bottom: 40px;
+  max-width: 72vw;
+}
+.workDate {
+  min-width: 18rem;
+  color: #333333;
+}
+.workName {
+  font-weight: 900;
+  font-size: larger;
+  margin-bottom: 4px;
+}
+.workRole {
+  font-size: larger;
+  margin-bottom: 4px;
+}
+
+.workContent {
+  margin-bottom: 12px;
+}
+.workContent li {
+  margin-bottom: 8px;
+}
+.workContent ul:last-child {
+  margin-bottom: 0px;
+}
+.workSkills {
+  display: flex;
+  justify-content: start;
+  flex-wrap: wrap;
+}
+.workSkills span {
+  padding: 4px 8px;
+  margin: 0px 8px 8px 0px;
+  margin-bottom: 8px;
+  border: 0px solid black;
+  color: #002ec9cc;
+  background-color: #0047f112;
+  border-radius: 5px;
 }
 
 @media (max-width: 1400px) {
-    .content {
-        width: 75%;
-    }
+  .content {
+    width: 75%;
+  }
 
-    .educationBlock {
-        width: 80%;
-    }
+  .educationBlock {
+    width: 80%;
+  }
 
-    .lottieImage {
-        background-image: none;
-        visibility: hidden;
-    }
+  .lottieImage {
+    background-image: none;
+    visibility: hidden;
+  }
 }
 
 @media (max-width: 800px) {
-    .title {
-        font-size: 35px;
-    }
+  .title {
+    font-size: 35px;
+  }
 
-    .content {
-        width: 90%;
-    }
+  .content {
+    width: 90%;
+  }
+
+  .workBlock {
+    display: block;
+  }
 }
 
 @media (max-width: 700px) {
-    .aboutOuterWrapper {
-        margin-top: 15vh;
-    }
+  .aboutOuterWrapper {
+    margin-top: 15vh;
+  }
 
-    .title {
-        font-size: 30px;
-    }
+  .title {
+    font-size: 30px;
+  }
 
-    .content {
-        width: 95%;
-    }
+  .content {
+    width: 95%;
+  }
 }
 
 @media (max-width: 600px) {
-    .aboutOuterWrapper {
-        margin-top: 10vh;
-    }
+  .aboutOuterWrapper {
+    margin-top: 10vh;
+  }
 
-    .title {
-        font-size: 23px;
-    }
+  .title {
+    font-size: 23px;
+  }
 
-    .content {
-        width: 100%;
-    }
+  .content {
+    width: 100%;
+  }
 }
