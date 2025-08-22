@@ -49,7 +49,7 @@ var Posts = [
       {
         type: "text",
         cont: `
-        The notification system is divided into 3 major components: the trackers, the Telegram bot, and the Discord bot. The Telegram and Discord bots are fairly self-explainatory, while the trackers will be described in more detail below.
+        The notification system is divided into 3 major components: the trackers, the Telegram bot, and the Discord bot. The Telegram and Discord bots are fairly self-explanatory, while the trackers will be described in more detail below.
         `,
       },
       {
