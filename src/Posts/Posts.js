@@ -1,16 +1,25 @@
 var Posts = [
   {
     title: "NotifyU",
+    pin: true,
     id: "1",
     type: "Personal",
     date: "----------",
     by: "Wen Kang",
     stack:
-      "TypeScript | PostgreSQL | Docker | Ansible | Linux | Haproxy | Nginx | Bash | Hetzner | Cloudflare | Supabase | CosmWasm",
-    img: "capyabaralabs.png",
-    linkName: ["X (formerly Twitter)", "Telegram Bot"],
-    linkUrl: ["https://x.com/NotifyU_Bot", "t.me/Notify_UBot"],
+      "TypeScript | PostgreSQL | Docker | Ansible | Linux | HAProxy | Nginx | Bash | Hetzner | Cloudflare | Supabase | CosmWasm",
+    img: "notifyu.png",
+    linkName: ["NotifyU's X", "SeaShanty's X", "Telegram Bot"],
+    linkUrl: [
+      "https://x.com/NotifyU_Bot",
+      "https://x.com/Capybara_Labs",
+      "t.me/Notify_UBot",
+    ],
     content: [
+      {
+        type: "image",
+        cont: `notifyu.png`,
+      },
       {
         type: "subtitle",
         cont: `Preface`,
@@ -19,7 +28,7 @@ var Posts = [
         type: "text",
         cont: `
         NotifyU is a real-time notification system for on-chain events on the Rujira blockchain (a Thorchain app-layer). 
-        It was originially known as SeaShanty on the Kujira blockchain, but after the chain's restructure to Rujira in early 2025, SeaShanty was rebranded to NotifyU.
+        Previously known as SeaShanty on the Kujira blockchain, it was rebranded to NotifyU after the chain restructured into Rujira in early 2025.
         `,
       },
       {
@@ -34,56 +43,65 @@ var Posts = [
         cont: `On-chain Notification System`,
       },
       {
+        type: "image",
+        cont: `notifyutrackers.png`,
+      },
+      {
         type: "text",
         cont: `
-        The notification system is segmented into 3 major parts: the trackers, the Telegram bot, and the Discord bot. The Telegram and Discord bot is fairly self-explainatory, while the trackers will be discribed more in detail below.
+        The notification system is divided into 3 major components: the trackers, the Telegram bot, and the Discord bot. The Telegram and Discord bots are fairly self-explainatory, while the trackers will be described in more detail below.
         `,
       },
       {
         type: "text",
         cont: `
-        Trackers are bots that handle alerts. They listen to blockchain events via polling or WebSockets, and when an event occurs, will send notifications to the user. 
-        The decision to use polling or WebSockets depends on several factors, such as event complexity, Remote Procedure Call (RPC) RPC node load, and time-to-alert (TTA) required.
+        Trackers are bots that generate alerts. They monitor blockchain events via polling or WebSockets, and send notifications to the user when an event occurs. 
+        The decision to use polling or WebSockets depends on several factors, such as event complexity, Remote Procedure Call (RPC) node load, and time-to-alert (TTA) required.
         `,
       },
       {
         type: "text",
         cont: `
-        One example is the Order Limit Alert bot. This bot monitors Rujira Trade's orderbook exchange and notifies users whenever their limit orders are filled.
-        Through testing, it was discovered that polling generated massive network overhead as the bot was polling slower markets that do not move frequently. This inefficiency worsened when the number of users and markets increased.
-        To solve this, WebSockets are used instead, allowing the bot to focus on markets with active trades.
+        For example, the Order Limit Alert bot monitors Rujira Trade's orderbook exchange and notifies users whenever their limit orders are filled.
+        Through testing, it was discovered that polling caused excessive network overhead because the bot was polling slower markets that do not move frequently. This inefficiency worsened as the number of users and markets monitored grew.
+        To address this, WebSockets are used, allowing the bot to focus only on active markets.
         `,
       },
       {
         type: "subtitle",
-        cont: `Robust Load-balanced Infrastucture`,
+        cont: `Robust Load-balanced Infrastructure`,
+      },
+      {
+        type: "image",
+        cont: `notifyunodes.png`,
       },
       {
         type: "text",
         cont: `
-        Initially, NotifyU relied on free public RPC nodes. However, those nodes rarely provided sufficient throughput and could not handle the volume of requests required by NotifyU.
-        This led to the decision to self-host NotifyU's RPC nodes, enabling the infrastructure to scale alongside the project.
+        Initially, NotifyU relied on free public RPC nodes, which often lacked sufficient throughput to handle the demanded.
+        Therefore, NotifyU's RPC nodes are self-hosted, enabling the infrastructure to scale alongside the project.
         `,
       },
       {
         type: "text",
         cont: `
-        To support the throughput needed, multiple RPC nodes are deployed, with Haproxy balancing traffic in a round robin fashion. Nginx is also used as a proxy to route traffic from NotifyU's trackers to the load balancer.
-        Deployment on Hetzner's bare metal server is managed with Docker, while Docker Compose is used to define multiple service profiles (such as the main node profile and the snapshot downloader profile).
+        To meet throughput demands, multiple RPC nodes are deployed with HAProxy load-balancing traffic in a round robin fashion. Nginx is also deployed to proxy traffic from NotifyU's trackers to the load balancer.
+        The deployment on Hetzner's dedicated server is managed with Docker, and Docker Compose is used to define multiple service profiles (such as the main node profile and the snapshot downloader profile).
         `,
       },
     ],
   },
   {
     title: "Chainflip Cryptocurrency Market Maker",
+    pin: true,
     id: "15",
     type: "Personal",
-    date: "----------",
+    date: "02/2025",
     by: "Wen Kang",
     stack:
       "TypeScript | Docker | Linux | Bash | Hetzner | Cloudflare | Hyperliquid | Chainflip",
     img: "cryptomarketmaker.png",
-    linkName: ["Chainflip, Hyperliquid"],
+    linkName: ["Chainflip", "Hyperliquid"],
     linkUrl: ["https://chainflip.io/", "https://hyperfoundation.org/"],
     content: [
       {
@@ -92,8 +110,8 @@ var Posts = [
       },
       {
         type: "text",
-        cont: `This market-making bot is built on top of Chainflip, a cross-chain swap platform that enable users to exchange assets between different blockchains such as Bitcoin, Ethereum, and Solana.
-        On Chainflip, market makers can provide liquidity through range orders or limit orders. Range orders are automatic and do not need active management by the market maker, while limit orders liquidity at a specific price and require active monitoring and management.
+        cont: `This market-making bot is built on Chainflip, a cross-chain swap platform that enables users to exchange assets between different blockchains such as Bitcoin, Ethereum, and Solana.
+        On Chainflip, market makers can provide liquidity through range orders or limit orders. Range orders are automatic and do not need active management by the market maker, whereas limit orders provide liquidity at a specific price and require active monitoring and management.
         `,
       },
       {
@@ -112,8 +130,8 @@ var Posts = [
       {
         type: "text",
         cont: `
-        The Stable Price strategy places orders around a fixed target price (not requiring a price feed), making it ideal for asset pairs that trade at near 1:1 ratio such as stablecoins like USDT.eth-USDC.eth, or wrapped assets like USDC.eth-USDC.arb. 
-        To ensure profitability, a spread is applied around the fixed price to capture fees and mitigate minor price fluctuations.
+        The Stable Price strategy places orders around a fixed target price (not requiring a price feed), making it ideal for asset pairs that trade near a 1:1 ratio, such as stablecoins like USDT.eth-USDC.eth, or wrapped assets like USDC.eth-USDC.arb. 
+        To remain profitable, a spread is set around the fixed price to capture fees and mitigate minor price fluctuations.
         `,
       },
       {
@@ -127,7 +145,8 @@ var Posts = [
       {
         type: "text",
         cont: `
-        The Dynamic Price strategy places orders around a moding target price derived from a live price feed, which in this case is the mid-price from Hyperliquid's perpetual platform. This approach is ideal for asset pairs that do not trade at parity, such as BTC-USDC and ETH-USDC. 
+        The Dynamic Price strategy places orders around a moving target price derived from a live price feed, which in this case is the mid-price from Hyperliquid's perpetual platform. 
+        This approach is ideal for asset pairs that do not trade at parity, such as BTC-USDC and ETH-USDC. 
         `,
       },
       {
@@ -137,14 +156,14 @@ var Posts = [
       {
         type: "text",
         cont: `
-One unique trait of placing limit orders on Chainflip is that liquidity providers can only act as market makers, not takers. That means that even if buy orders are placed above the prices of sell orders, they will not be automatically filled and can only filled by cross-chain swappers (market takers).
+A unique trait of placing limit orders on Chainflip is that liquidity providers can only act as market makers, not takers. That means that even if buy orders are placed above the prices of sell orders, they will not be automatically filled and can only filled by cross-chain swappers (market takers).
         `,
       },
       {
         type: "text",
         cont: `
-        Therefore, anchoring the target price to Chainflip's mid-price is risky, as malicious actors could place orders at unrealistic prices (and withdrawing immediately to avoid them being filled), causing the strategy to misprice its own orders and trades being executed far above or below the real market price, leading to extreme loses.
-        Since Hyperliquid limit orders can act as both market makers and takers (and has billions in daily volume), it is far more difficult for malicious actors to manipulate the mid price of the exchange. As a result, HyperLiqiud is used as the price feed for this strategy.        
+        Because of this, anchoring the target price to Chainflip's mid-price is risky. Malicious actors could place orders at unrealistic prices (and withdrawing immediately to avoid them being filled), causing the strategy to misprice its own orders and trades being executed far above or below the real market price, leading to extreme loses.
+        On the other hand, because Hyperliquid limit orders can act as both market makers and takers and has billions in daily volume, it is significantly more difficult for bad actors to manipulate the mid price. As a result, HyperLiqiud is used as the price feed for this strategy.        
         `,
       },
       {
@@ -158,8 +177,8 @@ One unique trait of placing limit orders on Chainflip is that liquidity provider
       {
         type: "text",
         cont: `
-The Delta Neutral strategy builds on top of the Dynamic Price approach by hedging its Chainflip positions on an external perpetual platform, which in this case is Hyperliquid. Whenever a volatile asset such as BTC or ETH is bought on Chainflip, the strategy opens an equivilent short position on Hyperliquid, reducing the price exposure to the volatile asset to near 0.
-While the strategy aims to remain as close to delta neutral as possible, it is still exposed to slippage between the Chainflip fill price and the Hyperliquid hedge price, as well as to funding rates.
+The Delta Neutral strategy builds on top of the Dynamic Price approach by hedging its Chainflip positions on an external perpetual platform, which in this case is Hyperliquid. Whenever a volatile asset such as BTC or ETH is bought on Chainflip, the strategy simultanteously opens an equivalant short position on Hyperliquid, effectively reducing the price exposure to near 0.
+While the strategy aims to remain as close to delta neutral as possible, it is still exposed to slippage between the Chainflip fill price and the Hyperliquid hedge price, as well as to Hyperliquid funding rates fluctuations.
         `,
       },
       {
@@ -191,7 +210,128 @@ While the strategy aims to remain as close to delta neutral as possible, it is s
     ],
   },
   {
+    title: "Telegram Trading Bot",
+    pin: false,
+    id: "51321",
+    type: "Personal",
+    date: "09/2023",
+    by: "Wen Kang",
+    stack: "TypeScript",
+    img: "bardbot.png",
+    linkName: ["GitHub"],
+    linkUrl: ["https://github.com/blushingchives/bard"],
+    content: [
+      {
+        type: "image",
+        cont: `bardbotmessage.png`,
+      },
+      {
+        type: "subtitle",
+        cont: `Summary`,
+      },
+      {
+        type: "text",
+        cont: `
+        This Telegram Trading Bot is built on the Kujira blockchain and allows users to trade on FIN (the blockchain's order-book exchange) and ORCA (the blochchain's democratised liquidation platform) directly through Telegram.
+        It eliminates the need to trade from a desktop and provides convenient access to the user's trading account via Telegram.
+        `,
+      },
+      {
+        type: "text",
+        cont: `
+        Although much of the bot is already functional and at MVP standard, it has not been made public because the key management system is still incomplete.
+        Currently, wallet keys are stored in plain text in the database, which pose a serious secruity risk as any data leak could potentially result in wallets being drained of their assets.
+        `,
+      },
+    ],
+  },
+  {
+    title: "Automated Liquidation Bot",
+    pin: false,
+    id: "1321",
+    type: "Personal",
+    date: "11/2023",
+    by: "Wen Kang",
+    stack: "TypeScript",
+    img: "liquidationbot.png",
+    linkName: ["GitHub"],
+    linkUrl: ["https://github.com/blushingchives/nautilus.js"],
+    content: [
+      {
+        type: "image",
+        cont: `kujiraorca.png`,
+      },
+      {
+        type: "subtitle",
+        cont: `What is ORCA?`,
+      },
+      {
+        type: "text",
+        cont: `
+        Kujira ORCA is a liquidation platform built on the Kujira Blockchain that democratises the liquidation. 
+        Traditionally, liquidations are handled privately behind the scenes, but ORCA allows regular user to participate by bidding for liquidations.
+        Users can place bids based on their preferred discount rates and ORCA will fill liquidation bids starting from the lowest discount upwards.
+        If the liquidation amount is less than the total bids at a given discount rate, the amount is split proportionally. For example, if User A's contributes to 1/3 of the bid value at that rate, User A will recieve 1/3 of the liquidated assets.
+        `,
+      },
+      {
+        type: "text",
+        cont: `
+        To prevent bots from gaming the system and to give regular users a fair chance of being filled, ORCA enforces a mandatory 10 minutes cooldown before a liquidation bid becomes active.
+        This prevents bots from rapidly withdrawing and placing bid to frontrun users.
+        `,
+      },
+      {
+        type: "subtitle",
+        cont: `Algorithm`,
+      },
+      {
+        type: "text",
+        cont: `
+        The algorithm for placing liquidation bids consists of 4 parts: Market Selection, Discount Selection, Bid Amount, Asset Resale.
+        `,
+      },
+      {
+        type: "text",
+        cont: `
+        Market Selection:
+        The bot iterates through all leverage market, looking for positions that are close to liquidation (eg. within a 3% price move). 
+        It then checks whether the estimated profit margin (fees + slippage + liquidation rate) exceeds the mandatory profit margin, ensuring each bid remains profitable.
+        The bot ranks each market by profitability, allowing it to bid on multiple markets as long as sufficient capital is available.
+        `,
+      },
+      {
+        type: "text",
+        cont: `
+        Discount Selection:
+        The bot determines which discount rate to place liquidation bids at. It prioritises bids that are likely to be fully filled, avoiding partially filled ones.
+        First, the bot calculates the total close-to-liquidatable assets on the market (y) and compares this with the sum of bids at each discount rate (xₙ, where n is the discount rate).
+        If xₙ > y, the bot bids at discount rate n-1, undercutting the lowest active rate and ensuring its bids are filled first.
+        if xₙ < y, the bot bids at the highest discount rate that still guarantees a full fill. 
+        This approach maximises profit while ensuring bids are regularly filled.
+        `,
+      },
+      {
+        type: "text",
+        cont: `
+        Bid Amount:
+        The bot determines the bid size by evaluating the total value of all close-to-liquidatable positions. 
+        It starts with the most profitable market and gradually allocates capital to subsequent markets if funds remain.
+        `,
+      },
+      {
+        type: "text",
+        cont: `
+        Asset Resale part:
+        To lock in profits, the bot immediately resells liquidated assets once a bid is filled
+        Although placing limit orders could reduce fees and potentially yield higher returns if the asset rebounds, the bot opts for a market sell to secure profits instantly.
+        `,
+      },
+    ],
+  },
+  {
     title: "NPortal (Final Year Project)",
+    pin: true,
     id: "3",
     type: "School",
     date: "03/2023",
@@ -209,8 +349,8 @@ While the strategy aims to remain as close to delta neutral as possible, it is s
       {
         type: "text",
         cont: `
-        The current timetable planning process in Ngee Ann Polytechnic is an incredibally time-consuming process requiring several lecturers to manually plan and consider a every single constraint.
-        The current system involves working on multiple Excel sheets that does not support concurrent editing or versioning, so lecturers need to make a new copy of the Excel sheet everytime they made edits and upload them onto a shared network drive.
+        The current timetable planning process in Ngee Ann Polytechnic is an incredibly time-consuming task requiring several lecturers to manually plan and account for every single constraint.
+        The current system involves working on multiple Excel sheets that do not support concurrent editing or versioning, so lecturers need to make a new copy of the Excel sheet every time they made edits and upload them onto a shared network drive.
         Furthermore, due to the lack of proper documentation and the complex nature of the timetabling process, it requires planning staff to have prior experience with the Excel sheets and makes onboarding new planning staff difficult.
         Therefore with everything combined, the current timetabling process is very inefficient, difficult and time-consuming. 
         `,
@@ -234,7 +374,7 @@ saving valuable time and resources in the process.
         type: "text",
         cont: `
 The other part of NPortal is its focus on fully automating the timetabling process. 
-Through research and analysis of the planning processes, it was identitfied that timetable planning is a NP-hard problem. So the team decided to use OctaPlanner, a Java-based framework that is built to solve these types of problems.
+Through research and analysis of the planning processes, it was identified that timetable planning is an NP-hard problem. So the team decided to use OctaPlanner, a Java-based framework that is built to solve these types of problems.
         `,
       },
       {
@@ -248,7 +388,7 @@ Through research and analysis of the planning processes, it was identitfied that
       {
         type: "text",
         cont: `
-              NPortal uses a microservice architecture where each service is distict and is containerised using Docker. Ensuring consistency between development and production environments. 
+              NPortal uses a microservice architecture where each service is distinct and is containerised using Docker, ensuring consistency between development and production environments. 
         `,
       },
       {
@@ -272,7 +412,7 @@ The system consists of one frontend service that serves the React frontend, and 
         type: "text",
         cont: `
         To solve these types of NP-hard problems, OctaPlanner, a Java-based framework was used. OctaPlanner works by running through and grading every possible iteration that fulfils the problem constraints, then returning the final iteration that has the best grade, which should in theory be the best possible allocation. 
-        However, due to the sheer number of constraints, it is nearly impossible to get a perfect grade and will have several cases where constraints arn't met, like 2 lessons occupying the same timeslot. In cases where constraints arn't met, OctaPlanner will highlight them and the planning team will have to manually intervene to deconflict.
+        However, due to the sheer number of constraints, it is nearly impossible to get a perfect grade and will have several cases where constraints aren't met, like 2 lessons occupying the same timeslot. In cases where constraints arn't met, OctaPlanner will highlight them and the planning team will have to manually intervene to deconflict.
         `,
       },
       {
@@ -284,21 +424,21 @@ The system consists of one frontend service that serves the React frontend, and 
       {
         type: "text",
         cont: `
-        Some module-student allocation constraints includes: Grade point average (GPA), elective ranking, lesson capacity, prerequisits (Networking1 needs to be taken before Networking2), lesson timings, and more. 
+        Some module-student allocation constraints includes: Grade point average (GPA), elective ranking, lesson capacity, prerequisites (Networking1 needs to be taken before Networking2), lesson timings, and more. 
         `,
       },
       {
         type: "text",
         cont: `
-        Since the development of the NPortal application and the research into the usage of OctaPlanner was conducted in parrallel, it was chosen that the data used in OctaPlanner will be modeled after the existing data formats instead of the revised data format used in the NPortal application. This was because the final database design of NPortal was still not finalised and using the existing data format would allow us to back-train with previous semester's results.
+        Since the development of the NPortal application and the research into the usage of OctaPlanner was conducted in parellel, it was chosen that the data used in OctaPlanner will be modeled after the existing data formats instead of the revised data format used in the NPortal application. This was because the final database design of NPortal was still not finalised and using the existing data format would allow us to back-train with previous semester's results.
         Since the legacy data format was used, the data had to be processed first as data had many invalid data, duplicate fields, outdated data, or data that just does not make sense.
         `,
       },
       {
         type: "text",
         cont: `
-After processing data, each constraint is modle
-        Since the legacy data format was used, the data had to be processed first as data had many invalid data, duplicate fields, outdated data, or data that just does not make sense.
+After processing data, each constraint is modeled
+        Since the legacy data format was used, the data had to be processed first as data had many invalid data, duplicate fields, outdated data, or nonsensical.
         `,
       },
       {
@@ -308,13 +448,14 @@ After processing data, each constraint is modle
       {
         type: "text",
         cont: `
-Due to the complexity and potential usefulness of this project, the lecturer in charge continued working on NPortal by taking in new waves of Final Year Project students every year. Even two years after the founding team has graduated (last checked 2025), two other teams have already worked on NPortal and continued to improve it.
+Due to the complexity and potential usefulness of this project, the lecturer in charge continued working on NPortal by taking in new waves of Final Year Project students every year. As of 2025, two years after the founding team graduated, two other teams have already worked on NPortal and continued to improve it.
         `,
       },
     ],
   },
   {
     title: "PFD Project (OCBC)",
+    pin: false,
     id: "4",
     type: "School",
     date: "02/2022",
@@ -611,6 +752,7 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
   },
   {
     title: "Anonymous Telegram ChatBot",
+    pin: false,
     id: "6",
     type: "Personal",
     date: "10/2021",
@@ -663,6 +805,7 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
   },
   {
     title: "TracknShare",
+    pin: false,
     id: "7",
     type: "School",
     date: "8/2021",
@@ -700,6 +843,7 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
   },
   {
     title: "Luminate",
+    pin: false,
     id: "9",
     type: "School",
     date: "2/2021",
@@ -732,6 +876,7 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
   },
   {
     title: "Bow With You",
+    pin: false,
     id: "10",
     type: "Personal",
     date: "11/2020",
@@ -761,6 +906,7 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
   },
   {
     title: "Todo Master",
+    pin: false,
     id: "11",
     type: "Personal",
     date: "11/2020",
@@ -790,6 +936,7 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
   },
   {
     title: "QR code scanner",
+    pin: false,
     id: "12",
     type: "Personal",
     date: "11/2020",
