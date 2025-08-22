@@ -49,7 +49,6 @@
 }
 .contentQuickLinks {
   display: flex;
-  align-items: center;
   justify-content: start;
 }
 
@@ -197,5 +196,9 @@
 
   .content {
     width: 100%;
+  }
+
+  .contentQuickLinks {
+    flex-direction: column;
   }
 }
