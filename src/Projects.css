@@ -182,3 +182,8 @@
     display: none;
   }
 }
+@media (max-width: 600px) {
+  .projectsOuterWrapper {
+    margin-top: 5vh;
+  }
+}

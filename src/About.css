@@ -201,4 +201,8 @@
   .contentQuickLinks {
     flex-direction: column;
   }
+
+  .aboutOuterWrapper {
+    margin-top: 10vh;
+  }
 }
