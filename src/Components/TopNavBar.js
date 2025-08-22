@@ -45,10 +45,9 @@ function TopNavBar(prop) {
             <img className="menuImage" src="leetcode.png"></img>
           </a> */}
           <a
-            href=""
+            href="https://github.com/blushingchives"
             target={"_blank"}
             className="menuItem menuItemImage"
-            style={{ pointerEvents: "none" }}
           >
             <img className="menuImage" src="GitHub.png"></img>
           </a>
@@ -87,7 +86,6 @@ function TopNavBar(prop) {
             href="https://github.com/blushingchives"
             target={"_blank"}
             className="menuItem menuItemImage"
-            style={{ pointerEvents: "none" }}
           >
             <img className="menuImage" src="GitHub.png"></img>
           </a>
