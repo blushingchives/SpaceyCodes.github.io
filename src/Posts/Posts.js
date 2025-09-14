@@ -22,7 +22,7 @@ var Posts = [
       },
       {
         type: "subtitle",
-        cont: `Preface`,
+        cont: `Summary`,
       },
       {
         type: "text",
