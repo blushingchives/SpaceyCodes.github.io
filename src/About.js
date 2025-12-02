@@ -28,7 +28,7 @@ function About() {
       <TopNavBar path="about"></TopNavBar>
       <div className="aboutOuterWrapper">
         <div className="contentBlock">
-          <div className="lottieImage"></div>
+          {/* <div className="lottieImage"></div> */}
           <div className="title">
             <div>A STUDENT FROM SINGAPORE,</div>
             <span>WHO AM I? </span>
@@ -40,7 +40,7 @@ function About() {
             natually curious, I have embarked on many personal projects
             throughout the years and have had the privilege to work with many
             different technologies such as full-stack development,
-            infrastructure orchastration, blockchain techologies, and more.
+            infrastructure orchastration, blockchain technologies, and more.
           </div>
           <div className="content"></div>
           <div className="contentQuickLinks">
@@ -131,7 +131,7 @@ function About() {
                     performance)
                   </li>
                   <li>
-                    Centre for Strategic Information Technology (CSIT)
+                    Centre for Strategic Infocomm Technologies (CSIT)
                     Scholarship
                   </li>
                   <li>Director's List 2020 - 2023</li>
@@ -210,7 +210,7 @@ function About() {
             <span className="workDate">Mar 2022 - Aug 2022</span>
             <span>
               <div className="workName">
-                Centre for Strategic Information Technology (CSIT)
+                Centre for Strategic Infocomm Technologies (CSIT)
               </div>
               <div className="workRole">IT Engineer Intern</div>
               <ul className="workContent bullet">
@@ -240,7 +240,7 @@ function About() {
             </span>
           </div>
           <div className="workBlock">
-            <span className="workDate">Mar 2023 - Jun 2023</span>
+            <span className="workDate">Mar 2022 - Jun 2022</span>
             <span>
               <div className="workName">
                 Flipside (formerly Flipside Crypto)

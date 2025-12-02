@@ -9,12 +9,8 @@ var Posts = [
     stack:
       "TypeScript | PostgreSQL | Docker | Ansible | Linux | HAProxy | Nginx | Bash | Hetzner | Cloudflare | Supabase | CosmWasm",
     img: "notifyu.png",
-    linkName: ["NotifyU's X", "SeaShanty's X", "Telegram Bot"],
-    linkUrl: [
-      "https://x.com/NotifyU_Bot",
-      "https://x.com/Capybara_Labs",
-      "t.me/Notify_UBot",
-    ],
+    linkName: ["Telegram Bot"],
+    linkUrl: ["t.me/Notify_UBot"],
     content: [
       {
         type: "image",
@@ -255,7 +251,7 @@ While the strategy aims to remain as close to delta neutral as possible, it is s
     stack: "TypeScript",
     img: "liquidationbot.png",
     linkName: ["GitHub"],
-    linkUrl: ["https://github.com/blushingchives/nautilus.js"],
+    linkUrl: ["https://github.com/blushingchives/orcabot"],
     content: [
       {
         type: "image",
