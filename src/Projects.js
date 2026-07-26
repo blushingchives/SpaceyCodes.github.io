@@ -66,7 +66,7 @@ class Projects extends Component {
     }
   }
   navItemClick = (event) => {
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     const boxes = document.querySelectorAll(".selectedProjectNavItem");
     boxes.forEach((box) => {
       box.classList.remove("selectedProjectNavItem");
@@ -94,7 +94,7 @@ class Projects extends Component {
     });
 
     Posts.Posts = sortPosts(Posts.Posts);
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     document.title = "Wen Kang | Projects";
     return (
       <div>
