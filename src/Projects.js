@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import { Component } from "react";
 import "./Projects.css";
 import Post from "./Post";
 import Posts from "./Posts/Posts";

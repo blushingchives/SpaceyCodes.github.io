@@ -2,7 +2,6 @@ import "./App.css";
 import About from "./About";
 import Projects from "./Projects";
 import Home from "./Home";
-import React from "react";
 import { Routes, Route, Navigate } from "react-router-dom";
 
 function App() {
