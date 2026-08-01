@@ -32,7 +32,7 @@ function About() {
           <div className="title">
             <div>A STUDENT FROM SINGAPORE,</div>
             <span>WHO AM I? </span>
-            <span className="titleSlash">//</span>
+            <span className="titleSlash">{"//"}</span>
           </div>
           <div className="content">
             Hi, I'm Lee Wen Kang, a Computer Science undergraduate at the
@@ -94,7 +94,7 @@ function About() {
           <div className="title">
             <div>MY ACADEMIC JOURNEY</div>
             <span>THROUGHOUT THE YEARS </span>
-            <span className="titleSlash">//</span>
+            <span className="titleSlash">{"//"}</span>
           </div>
           <div>
             <span className="educationBlock">
@@ -171,7 +171,7 @@ function About() {
           <div className="title">
             <div>WORK EXPERIENCE</div>
             <span>OVER THE YEARS </span>
-            <span className="titleSlash">//</span>
+            <span className="titleSlash">{"//"}</span>
           </div>
           <div className="workBlock">
             <span className="workDate">May 2026 - Aug 2026</span>
@@ -296,7 +296,7 @@ function About() {
           <div className="title">
             <div>NOTABLE ACHIEVEMENTS</div>
             <span>OVER THE YEARS </span>
-            <span className="titleSlash">//</span>
+            <span className="titleSlash">{"//"}</span>
           </div>
           <div>
             <div className="year">2023</div>

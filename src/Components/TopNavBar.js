@@ -1,14 +1,14 @@
-import { Routes, Route, Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
 import "./TopNavBar.css";
 function TopNavBar(prop) {
   var classA = "";
   var classB = "";
   var classC = "";
-  if (prop.path == "home") {
+  if (prop.path === "home") {
     classA = "selectedItem";
-  } else if (prop.path == "about") {
+  } else if (prop.path === "about") {
     classB = "selectedItem";
-  } else if (prop.path == "projects") {
+  } else if (prop.path === "projects") {
     classC = "selectedItem";
   }
 
@@ -47,16 +47,18 @@ function TopNavBar(prop) {
           <a
             href="https://github.com/blushingchives"
             target={"_blank"}
+            rel="noreferrer"
             className="menuItem menuItemImage"
           >
-            <img className="menuImage" src="GitHub.png"></img>
+            <img className="menuImage" src="GitHub.png" alt="GitHub"></img>
           </a>
           <a
             href="https://www.linkedin.com/in/leewenkang/"
             target={"_blank"}
+            rel="noreferrer"
             className="menuItem menuItemImage"
           >
-            <img className="menuImage" src="LinkedIn2.png"></img>
+            <img className="menuImage" src="LinkedIn2.png" alt="LinkedIn"></img>
           </a>
         </span>
       </div>
@@ -85,16 +87,18 @@ function TopNavBar(prop) {
           <a
             href="https://github.com/blushingchives"
             target={"_blank"}
+            rel="noreferrer"
             className="menuItem menuItemImage"
           >
-            <img className="menuImage" src="GitHub.png"></img>
+            <img className="menuImage" src="GitHub.png" alt="GitHub"></img>
           </a>
           <a
             href="https://www.linkedin.com/in/leewenkang/"
             target={"_blank"}
+            rel="noreferrer"
             className="menuItem menuItemImage"
           >
-            <img className="menuImage" src="LinkedIn2.png"></img>
+            <img className="menuImage" src="LinkedIn2.png" alt="LinkedIn"></img>
           </a>
         </span>
       </div>

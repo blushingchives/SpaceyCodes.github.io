@@ -3,12 +3,9 @@ import TopNavBar from "./Components/TopNavBar";
 import "./Home.css";
 
 function Home() {
-  var counter = 1;
-  console.log("New Page" + counter);
   var classA = "homeTitle1";
   var classB = "homeTitle2 removeBorder";
   var classC = "homeTitle3 removeBorder";
-  var classD = "homeTitle4 removeBorder";
   var classE = "homeTitlePlaceHolder";
   console.log("final: ", window.firstVisit);
   // if (window.firstVisit) {
@@ -25,26 +22,28 @@ function Home() {
   //     classD = "homeTitlePlaceHolder removeBorder";
   // }
 
-  function callfunction(event) {
-    console.log("start" + counter);
-    // Change number according to number of lines.
-    if (counter == 3) {
-      window.removeEventListener("webkitAnimationEnd", callfunction);
+  useEffect(() => {
+    let counter = 1;
+
+    function callfunction(event) {
+      // Change number according to number of lines.
+      if (counter === 3) {
+        window.removeEventListener("webkitAnimationEnd", callfunction);
+        document
+          .getElementsByClassName("homeTitle" + counter)[0]
+          .classList.add("finalState");
+        counter = 1;
+        return;
+      }
       document
         .getElementsByClassName("homeTitle" + counter)[0]
-        .classList.add("finalState");
-      counter = 1;
-      return;
+        .classList.add("removeBorder");
+      counter += 1;
+      document
+        .getElementsByClassName("homeTitle" + counter)[0]
+        .classList.remove("removeBorder");
     }
-    document
-      .getElementsByClassName("homeTitle" + counter)[0]
-      .classList.add("removeBorder");
-    counter += 1;
-    document
-      .getElementsByClassName("homeTitle" + counter)[0]
-      .classList.remove("removeBorder");
-  }
-  useEffect(() => {
+
     document.title = "Wen Kang";
 
     window.addEventListener("webkitAnimationEnd", callfunction);
@@ -58,16 +57,20 @@ function Home() {
       <TopNavBar path="home"></TopNavBar>
       <div className="homeTitleWrapper">
         <div className="homeTitle">
-          <div className={classA}>// Aspiring Programmer</div>
+          <div className={classA}>{"// Aspiring Programmer"}</div>
         </div>
         <div>&nbsp;</div>
         <div className="homeTitle">
-          <div className={classB}>// NUS Computer Science Undergraduate</div>
+          <div className={classB}>
+            {"// NUS Computer Science Undergraduate"}
+          </div>
         </div>
         {/* Class E is a place holder. Put on widest text to ensure text is centered properly */}
-        <div className={classE}>// NUS Computer Science Undergraduate</div>{" "}
+        <div className={classE}>
+          {"// NUS Computer Science Undergraduate"}
+        </div>{" "}
         <div className="homeTitle">
-          <div className={classC}>// Curious and Passionate</div>
+          <div className={classC}>{"// Curious and Passionate"}</div>
         </div>
         {/* <div>&nbsp;</div>
                 <div className="homeTitle"><div className={classD}>// Web3 Enthusiast</div></div> */}

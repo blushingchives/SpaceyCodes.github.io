@@ -49,7 +49,7 @@
 }
 .contentQuickLinks {
   display: flex;
-  justify-content: start;
+  justify-content: flex-start;
 }
 
 .contentQuickLinks > span {
@@ -100,7 +100,7 @@
 .workBlock {
   font-family: "Inconsolata", monospace;
   display: flex;
-  justify-content: start;
+  justify-content: flex-start;
   margin-bottom: 40px;
   max-width: 72vw;
 }
@@ -129,7 +129,7 @@
 }
 .workSkills {
   display: flex;
-  justify-content: start;
+  justify-content: flex-start;
   flex-wrap: wrap;
 }
 .workSkills span {

@@ -40,36 +40,40 @@ function Projects(prop) {
         <a
           className="projectDescriptionLinkItem"
           href={Post.linkUrl[0]}
-          target={"_Blank"}
+          target={"_blank"}
+          rel="noreferrer"
         >
           {Post.linkName[0]}
         </a>
         {Post.linkName.map((item, index) => {
-          if (index != 0) {
+          if (index !== 0) {
             return (
               <span key={index}>
                 <span>&nbsp;/&nbsp;</span>
                 <a
                   className="projectDescriptionLinkItem"
                   href={Post.linkUrl[index]}
-                  target={"_Blank"}
+                  target={"_blank"}
+                  rel="noreferrer"
                 >
                   {Post.linkName[index]}
                 </a>
               </span>
             );
           }
+          return null;
         })}
       </div>
       <div>-----</div>
       {Post.content.map((item, index) => {
-        if (item.type == "text") {
+        if (item.type === "text") {
           return <ProjectDescriptionContent key={index} item={item} />;
-        } else if (item.type == "subtitle") {
+        } else if (item.type === "subtitle") {
           return <ProjectDescriptionSubtitle key={index} item={item} />;
-        } else if (item.type == "image") {
+        } else if (item.type === "image") {
           return <ProjectDescriptionImage key={index} item={item} />;
         }
+        return null;
       })}
     </div>
   );
@@ -83,7 +87,7 @@ function ProjectDescriptionSubtitle(prop) {
 function ProjectDescriptionImage(prop) {
   return (
     <div className="projectDescriptionImage">
-      <img src={"ProjectPageImage/" + prop.item.cont} />
+      <img src={"ProjectPageImage/" + prop.item.cont} alt="" />
     </div>
   );
 }

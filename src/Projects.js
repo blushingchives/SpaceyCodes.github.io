@@ -103,7 +103,7 @@ class Projects extends Component {
           <div className="projectTop">
             <div className="projectTitle">
               <span>Projects </span>
-              <span className="titleSlash">//</span>
+              <span className="titleSlash">{"//"}</span>
             </div>
             <div className="projectTitlePlaceHolder">
               <span>Projects </span>
@@ -115,11 +115,13 @@ class Projects extends Component {
           <div className="projectBottom">
             <div className="projectNav" onScroll={this.scrollFunction}>
               {Posts.Posts.map((item, index) => {
-                if (item.id == this.state.idKey) {
-                  var classN = "projectNavItem selectedProjectNavItem";
-                  var classB = "projectNavTitle selectedProjectNavTitle";
+                var classN;
+                var classB;
+                if (item.id === this.state.idKey) {
+                  classN = "projectNavItem selectedProjectNavItem";
+                  classB = "projectNavTitle selectedProjectNavTitle";
                 } else {
-                  var classN = "projectNavItem";
+                  classN = "projectNavItem";
                   classB = "projectNavTitle";
                 }
                 return (
@@ -132,6 +134,7 @@ class Projects extends Component {
                     <img
                       className="projectNavThumbNail"
                       src={"ProjectThumbNail/" + item.img}
+                      alt={item.title}
                     />
                     <div className="projectNavTextContent">
                       <span className="projectNavType">{item.type}</span>
