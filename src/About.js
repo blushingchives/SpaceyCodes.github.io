@@ -174,10 +174,40 @@ function About() {
             <span className="titleSlash">//</span>
           </div>
           <div className="workBlock">
+            <span className="workDate">May 2026 - Aug 2026</span>
+            <span>
+              <div className="workName">Central Provident Fund Board</div>
+              <div className="workRole">Software Engineer Intern</div>
+              <ul className="workContent bullet">
+                <li>
+                  Designed and implemented a Role-Based Access Control (RBAC)
+                  system for an internal app-hosting platform.
+                </li>
+                <li>
+                  Explored implementation of serverless deployments of AI agents
+                  via AWS AgentCore and S3, ensuring runtime isolation and
+                  persistent memory across ephemeral sessions.
+                </li>
+                <li>
+                  Migrated key search functionalities of a Retrieval-Augmented
+                  Generation (RAG) system from a NextJS backend to a dedicated
+                  Model Context Protocol (MCP) server.
+                </li>
+              </ul>
+              <div className="workSkills">
+                <span>TypeScript (Javascript)</span>
+                <span>NextJS</span>
+                <span>AWS</span>
+                <span>AI Agents</span>
+                <span>Model Context Protocol (MCP)</span>
+              </div>
+            </span>
+          </div>
+          <div className="workBlock">
             <span className="workDate">Apr 2023 - May 2023</span>
             <span>
               <div className="workName">Ngee Ann Polytechic</div>
-              <div className="workRole">Software Engineer</div>
+              <div className="workRole">Software Engineer (Contract)</div>
               <ul className="workContent bullet">
                 <li>Continued development of NPortal (Final Year Project).</li>
                 <li>
