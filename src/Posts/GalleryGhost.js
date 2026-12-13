@@ -37,8 +37,18 @@ const galleryGhostContent = [
     cont: "GalleryGhost brings the narration of an audio guide and the visual cues of AR together in a personal virtual museum guide on Snap’s Specs AR glasses. When a visitor looks towards a supported exhibit, such as a painting or sculpture, the glasses recognise the exhibit and a virtual guide appears beside the artwork to tell its story.",
   },
   {
+    type: "image",
+    cont: "galleryghost-standing-pair.png",
+    alt: "GalleryGhost standing beside The Scream and David.",
+  },
+  {
     type: "text",
     cont: "Visitors can ask questions as they look around. If someone asks, “Why is that figure facing the other way?”, the virtual guide can point to the figure and highlight a detail in the painting as it explains the answer. When the visitor moves on, the guide walks with them and takes its place beside the next exhibit, ready for the next question.",
+  },
+  {
+    type: "image",
+    cont: "galleryghost-pointing-pair.png",
+    alt: "GalleryGhost pointing to highlighted details in The Scream and Wheat Field with Cypresses.",
   },
   {
     type: "text",
