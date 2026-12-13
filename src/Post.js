@@ -87,7 +87,7 @@ function ProjectDescriptionSubtitle(prop) {
 function ProjectDescriptionImage(prop) {
   return (
     <div className="projectDescriptionImage">
-      <img src={"ProjectPageImage/" + prop.item.cont} alt="" />
+      <img src={"ProjectPageImage/" + prop.item.cont} alt={prop.item.alt || ""} />
     </div>
   );
 }

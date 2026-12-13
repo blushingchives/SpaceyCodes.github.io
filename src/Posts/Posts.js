@@ -1,3 +1,5 @@
+import galleryGhostContent from "./GalleryGhost";
+
 var Posts = [
   {
     title: "NotifyU",
@@ -89,7 +91,7 @@ var Posts = [
   },
   {
     title: "Chainflip Cryptocurrency Market Maker",
-    pin: true,
+    pin: false,
     id: "15",
     type: "Personal",
     date: "02/2025",
@@ -202,6 +204,211 @@ While the strategy aims to remain as close to delta neutral as possible, it is s
         Another limitation is the simplicity of the strategies. Professional market makers often employ more complex, multi-platform approaches that smaller strategies cannot match. 
         Some market makers can even afford to place intentionally lossing orders (as shown in image above) in order to rebalance their portfolios, all while maintaining an overall profitability for their strategy. This makes it nearly impossible for simpler strategies to compete for trading volume.
         `,
+      },
+    ],
+  },
+  {
+    title: "GalleryGhost",
+    pin: false,
+    id: "galleryghost",
+    type: "Hackathon",
+    date: "12/2026",
+    by: "Wen Kang",
+    stack: "Snap Specs | Lens Studio | Node.js",
+    img: "galleryghost.png",
+    linkName: ["YouTube Demo", "Devpost", "GitHub"],
+    linkUrl: [
+      "https://www.youtube.com/watch?v=wkmPTwnx7ck",
+      "https://devpost.com/software/galleryghost",
+      "https://github.com/blushingchives/galleryghost",
+    ],
+    content: [
+      { type: "image", cont: "galleryghost-banner.png" },
+      ...galleryGhostContent,
+    ],
+  },
+  {
+    title: "NUS FindMyWay",
+    pin: false,
+    id: "findmyway",
+    type: "Personal",
+    date: "09/2026",
+    by: "Wen Kang",
+    stack:
+      "TypeScript | React Native | Expo | Cloudflare Workers | OpenStreetMap",
+    img: "findmyway-logo.png",
+    linkName: [],
+    linkUrl: [],
+    content: [
+      {
+        type: "subtitle",
+        cont: `Summary`,
+      },
+      {
+        type: "text",
+        cont: `FindMyWay is an unofficial campus companion for NUS students to discover nearby study rooms, compare walking and shuttle journeys, and organise weekly destinations through NUSMods timetable import. The app brings these decisions together on an interactive campus map: where can I study, how do I get there, and where do I need to be next? It is under development and is not affiliated with NUS.`,
+      },
+      {
+        type: "subtitle",
+        cont: `Study Spots: Finding Somewhere to Study`,
+      },
+      {
+        type: "text",
+        cont: `A break between classes is more useful when students can find a nearby room and know how long it is expected to remain free. Study Spots shows teaching rooms with no class scheduled at the current time, both on the map and in a list. Labels such as "Free until 14:00" help students judge whether a room suits a quick revision session or a longer study break. Selecting a room opens its place details, with access to directions.`,
+      },
+      {
+        type: "text",
+        cont: `The backend checks venue schedules against Singapore local time, the day of the week, and teaching-week information. It excludes rooms with an ongoing scheduled class, finds the next lesson, and filters candidates within a geographic radius before sorting them by straight-line distance. This is schedule-based availability: it cannot detect other occupants, unscheduled activities, or access restrictions, and the app explains that availability is not guaranteed.`,
+      },
+      {
+        type: "subtitle",
+        cont: `Directions: Comparing the Whole Journey`,
+      },
+      {
+        type: "text",
+        cont: `Getting across campus involves more than choosing a bus service. Directions compares up to five walking and shuttle itineraries, showing estimated durations and whether a journey is walking-only, direct, or requires transfers. Students can inspect the selected path on the map and expand each bus leg to see intermediate stops, with clear boarding and alighting labels alongside walking distances and times.`,
+      },
+      {
+        type: "text",
+        cont: `The planner combines Dijkstra search across walking, boarding, riding, alighting, and transfer connections with A* routing on an OpenStreetMap-derived pedestrian graph. Walking connections to bus stops use routed distances where possible, because a nearby stop may still require a longer walk around buildings. Weighted path costs favour sheltered paths and selected campus corridors while penalising stairs; reported distances remain actual metres. Supplementary map data fills in missing pedestrian links.`,
+      },
+      {
+        type: "text",
+        cont: `Journey times are estimates based on modelled walking and bus speeds, stop dwell time, and a fixed boarding wait. The planner does not optimise against live bus arrivals, and walking paths can fall back to a straight line where graph routing is unavailable. The feature provides map-based itinerary guidance rather than voice-guided navigation or guaranteed step-free routes.`,
+      },
+      {
+        type: "subtitle",
+        cont: `Saved Routes: Keeping the Week Organised`,
+      },
+      {
+        type: "text",
+        cont: `Students repeatedly travel to the same class venues, so Saved Routes turns those destinations into a weekly list. A venue or bus stop can be saved with a weekday and intended arrival time. Entries are ordered by time, with a current-time marker and dimmed past entries in today's view. Tapping an entry opens the destination on the map, ready to request directions.`,
+      },
+      {
+        type: "text",
+        cont: `NUSMods timetable import makes it easier to populate the list. Students paste a shared timetable link and review a preview before saving. The app parses selected modules and lesson groups, matches them against its available venue schedule data, and creates destinations with class times, lesson details, and teaching-week metadata. The preview flags unmatched selections, and duplicate entries are filtered when saving. AsyncStorage keeps saved destinations on the device between sessions.`,
+      },
+      {
+        type: "text",
+        cont: `Saved Routes stores scheduled destinations, not fixed itineraries. Arrival times organise the list without automatically scheduling journeys, and timetable import is a one-time match against available data rather than continuous account synchronisation. Teaching-week information is displayed, but the weekly list does not filter entries by the current teaching week.`,
+      },
+      {
+        type: "subtitle",
+        cont: `Connecting the Features`,
+      },
+      {
+        type: "text",
+        cont: `A student could import their timetable, open a saved class venue, look for a nearby Study Spot during a break, and compare ways to reach it through Directions. Each step returns to the same place-and-map experience, connecting timetable planning with the practical decisions students make while moving around campus.`,
+      },
+      {
+        type: "subtitle",
+        cont: `Architecture`,
+      },
+      {
+        type: "text",
+        cont: `The mobile app uses React Native, Expo Router, and TypeScript, with one persistent MapLibre map beneath its tabs and bottom sheets. A Cloudflare Worker API handles place search, route planning, and Study Spots. A shared core package contains routing algorithms, geographic utilities, types, and campus datasets, keeping the route computation separate from the mobile interface.`,
+      },
+      {
+        type: "text",
+        cont: `The repository uses npm workspaces for the mobile app, a Next.js web app, shared core package, and API service. Downloaded, versioned datasets support mobile map rendering and timetable matching, while route computation is delegated to the API. Local data and saved destinations persist on the device, but the app is not fully available offline.`,
+      },
+    ],
+  },
+  {
+    title: "Predictive Rate-limiting Orchestrator",
+    pin: false,
+    id: "predictive-rate-limiting-orchestrator",
+    type: "Hackathon",
+    date: "08/2026",
+    by: "Wen Kang and Dong En",
+    stack: "TypeScript | Docker | Codex-CLI | BytePlus",
+    img: "TikTokTechJam2026.png",
+    linkName: ["YouTube Demo", "Devpost", "GitHub"],
+    linkUrl: [
+      "https://youtu.be/4nHOAAOxVVo",
+      "https://devpost.com/software/predictive-rate-limiting-orchastrator",
+      "https://github.com/blushingchives/CodeJam",
+    ],
+    content: [
+      {
+        type: "image",
+        cont: `TiktokTechJam2026-website.png`,
+      },
+      {
+        type: "subtitle",
+        cont: `Summary`,
+      },
+      {
+        type: "text",
+        cont: `A token budget governance layer that re-forecasts an agent workflow's token cost after every task and stops for human approval before the run is projected to overspend. Built for TikTok TechJam 2026's Agent Launchpad problem statement.`,
+      },
+      {
+        type: "subtitle",
+        cont: `Problem Statement`,
+      },
+      {
+        type: "text",
+        cont: `Typical agentic platforms such as Codex and Claude Code provide basic token rate-limiting solutions like Request-Per-Minute (RPM) or Token-Per-Minute (TPM), which while may be sufficient in limiting excessive usage and cost, only restrict usage after the damage has been done.`,
+      },
+      {
+        type: "text",
+        cont: `So, if an agent run is on track to consume five times its budget, typical rate-limiting system will only trigger when actual tokens are spent.`,
+      },
+      {
+        type: "text",
+        cont: `Even if agents were asked to estimate its token usage before executing its plan, these estimate would be wildly inaccurate. A study of token consumption in agentic coding tasks found that frontier models predict their own token usage only weakly (Pearson correlations up to about 0.39) and systematically underestimate the real cost.`,
+      },
+      {
+        type: "text",
+        cont: `Therefore, simply asking the agent to estimate its own token usage is unrepresentitive of the actual work that needs to be done.`,
+      },
+      {
+        type: "subtitle",
+        cont: `Proposed Solution`,
+      },
+      {
+        type: "text",
+        cont: `Our proposed solution is a predictive rate-limiting orchestrator middleware that ingests planned tasks with work estimates (similar to a planner-orchestrator system), and re-forecasts the projected workflow's total token usage after every task. If the projected token usage is above the token budget, the workflow will pause and require user confirmation before continuing.`,
+      },
+      {
+        type: "text",
+        cont: `Unlike asking the planning agent to predict an absolute token cost, planning agents in this system are required to state, in relative terms, how much of the total effort each sub-task should represent. This allows for more flexibility and allows token usage to fluctuate above or below forecasts as long as it stays within the budget.`,
+      },
+      {
+        type: "text",
+        cont: `Therefore, this system effectively projects and rate-limits agent executions based on current token usage. Ensuring that usage constraints are enforced before any real damage is done.`,
+      },
+      {
+        type: "image",
+        cont: `predictive-orchestrator-architecture.png`,
+      },
+      {
+        type: "subtitle",
+        cont: `Example Use Case`,
+      },
+      {
+        type: "text",
+        cont: `An operator asks an agent to add a health endpoint to a service with a budget of 12,000 tokens. The plan has four tasks: inspect the workspace (weight 1), implement the endpoint (weight 4), add and run a test (weight 3), and report the result (weight 2). The total weight is 10.`,
+      },
+      {
+        type: "text",
+        cont: `The first task consumes 4,200 tokens. With 9 units of work remaining, the forecast becomes 4,200 + (4,200 × 9) = 42,000 tokens. Because this exceeds the 12,000-token budget, the orchestrator sets the workflow to PAUSED_BUDGET_APPROVAL before dispatching task 2. The operator can make an informed decision before more tokens are spent.`,
+      },
+      {
+        type: "subtitle",
+        cont: `Limitations`,
+      },
+      {
+        type: "text",
+        cont: `The hackathon prototype focuses on forecasting, task dispatch, and budget enforcement. The planner has a single planning turn without interactive clarification, and improving the accuracy of its relative work estimates remains a separate problem. The current implementation supports a single-agent sequential workflow; extending the approach to multiple agents is future work.`,
+      },
+      {
+        type: "subtitle",
+        cont: `Learning Points`,
+      },
+      {
+        type: "text",
+        cont: `We started by reflecting on the pain points we encountered while using coding agents for school and work. After exploring several ideas, we focused on predictive rate-limiting and studied how it could fit into existing planner-orchestrator systems. Keeping the hackathon scope focused on the middleware helped us build the core functionality within the available time and learn more about AI workflow architecture.`,
       },
     ],
   },
@@ -961,4 +1168,5 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
     ],
   },
 ];
-module.exports = { Posts };
+const projectData = { Posts };
+export default projectData;

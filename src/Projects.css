@@ -100,6 +100,11 @@
   margin-right: 10px;
 }
 
+#galleryghost .projectNavThumbNail {
+  transform: scale(1.25);
+  clip-path: inset(10% round 2.4px);
+}
+
 .projectNavTextContent {
   font-size: smaller;
   align-self: flex-end;
