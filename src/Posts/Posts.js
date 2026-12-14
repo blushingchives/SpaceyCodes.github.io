@@ -223,7 +223,21 @@ While the strategy aims to remain as close to delta neutral as possible, it is s
       "https://github.com/blushingchives/galleryghost",
     ],
     content: [
-      { type: "image", cont: "galleryghost-banner.png" },
+      {
+        type: "gallery",
+        cont: [
+          {
+            type: "image",
+            cont: "galleryghost-banner.png",
+            alt: "GalleryGhost, your personal AR museum guide",
+          },
+          {
+            type: "youtube",
+            cont: "https://www.youtube.com/watch?v=wkmPTwnx7ck",
+            alt: "GalleryGhost demo",
+          },
+        ],
+      },
       ...galleryGhostContent,
     ],
   },
@@ -331,8 +345,14 @@ While the strategy aims to remain as close to delta neutral as possible, it is s
     ],
     content: [
       {
-        type: "image",
-        cont: `TiktokTechJam2026-website.png`,
+        type: "gallery",
+        cont: [
+          {
+            type: "youtube",
+            cont: "https://youtu.be/4nHOAAOxVVo",
+            alt: "TikTok TechJam 2026 demo",
+          },
+        ],
       },
       {
         type: "subtitle",
@@ -381,6 +401,7 @@ While the strategy aims to remain as close to delta neutral as possible, it is s
       {
         type: "image",
         cont: `predictive-orchestrator-architecture.png`,
+        alt: "Predictive rate-limiting architecture",
       },
       {
         type: "subtitle",
@@ -971,6 +992,7 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
       {
         type: "image",
         cont: `tele.JPG`,
+        alt: "Anonymous Telegram chat demo",
       },
       {
         type: "text",
@@ -1023,7 +1045,7 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
     content: [
       {
         type: "image",
-        cont: `tracknshareplaystore.JPG`,
+        cont: "tracknshareplaystore.jpg",
       },
       {
         type: "text",
@@ -1061,7 +1083,7 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
     content: [
       {
         type: "image",
-        cont: `luminate2.png`,
+        cont: "luminate2.PNG",
       },
       {
         type: "text",
@@ -1121,7 +1143,7 @@ Due to the complexity and potential usefulness of this project, the lecturer in 
     content: [
       {
         type: "image",
-        cont: `Todomasterimg.png`,
+        cont: "Todomasterimg.PNG",
       },
       {
         type: "text",

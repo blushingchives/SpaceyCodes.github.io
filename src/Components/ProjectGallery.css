@@ -1,0 +1,102 @@
+.projectGallery {
+  margin: 24px 0 36px;
+}
+
+.galleryViewer {
+  aspect-ratio: 16 / 9;
+  max-height: 60vh;
+  width: 100%;
+  background: #f4f4f4;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.galleryViewer iframe,
+.galleryViewer a,
+.galleryViewer img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border: 0;
+}
+
+.galleryViewer img {
+  cursor: zoom-in;
+}
+
+.galleryCaption,
+.galleryControls,
+.galleryThumbnails {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.galleryCaption {
+  margin: 12px 0;
+  line-height: 1.35;
+}
+
+.galleryCaption span:last-child {
+  white-space: nowrap;
+  color: #555;
+}
+
+.galleryControls button {
+  background: #eee;
+  color: black;
+  border: 0;
+  border-radius: 4px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.galleryControls > button {
+  flex: 0 0 40px;
+  font-size: 30px;
+  min-height: 44px;
+}
+
+.galleryControls > button:hover {
+  color: white;
+  background: black;
+}
+
+.galleryThumbnails {
+  flex: 1;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.galleryThumbnails button {
+  position: relative;
+  width: clamp(44px, 15%, 100px);
+  aspect-ratio: 16 / 10;
+  min-height: 44px;
+  border: 2px solid transparent;
+}
+
+.galleryThumbnails button:hover,
+.galleryThumbnails button[aria-pressed="true"] {
+  border-color: black;
+}
+
+.galleryThumbnails img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.galleryThumbnails span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #0006;
+  color: white;
+}

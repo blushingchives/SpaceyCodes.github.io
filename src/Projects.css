@@ -135,6 +135,7 @@
 }
 
 .projectDescription {
+  min-width: 0;
   text-overflow: clip;
   flex: 1;
   font-family: "Inconsolata", monospace;
@@ -168,6 +169,7 @@
   }
 
   .projectNav {
+    z-index: 1;
     border: none;
     display: flex;
     flex-direction: row;

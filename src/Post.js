@@ -1,5 +1,6 @@
 import "./Post.css";
 import Posts from "./Posts/Posts";
+import ProjectGallery from "./Components/ProjectGallery";
 function Projects(prop) {
   let Post;
   Posts.Posts.forEach((post) => {
@@ -72,6 +73,14 @@ function Projects(prop) {
           return <ProjectDescriptionSubtitle key={index} item={item} />;
         } else if (item.type === "image") {
           return <ProjectDescriptionImage key={index} item={item} />;
+        } else if (item.type === "gallery") {
+          return (
+            <ProjectGallery
+              key={Post.id + "-" + index}
+              title={Post.title}
+              items={item.cont}
+            />
+          );
         }
         return null;
       })}

@@ -1,3 +1,19 @@
+# Project galleries
+
+Add a gallery anywhere in a post's `content` array. Slides appear in the order
+listed. Opening images and other `image` entries outside the gallery keep their
+normal styling. Place local image files in `public/ProjectPageImage/`.
+
+```js
+{
+  type: "gallery",
+  cont: [
+    { type: "youtube", cont: "https://youtu.be/wkmPTwnx7ck", alt: "GalleryGhost demo" },
+    { type: "image", cont: "galleryghost-standing-pair.png", alt: "The guide beside The Scream and David" },
+  ],
+}
+```
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
