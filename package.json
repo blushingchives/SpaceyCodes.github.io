@@ -9,6 +9,9 @@
     "react-scripts": "5.0.0"
   },
   "scripts": {
+    "prestart": "node scripts/generateImageDimensions.js",
+    "prebuild": "node scripts/generateImageDimensions.js",
+    "pretest": "node scripts/generateImageDimensions.js",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "buildAll": "set PUBLIC_URL=.&&npm run build",
@@ -31,5 +34,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "image-size": "^2.4.0"
   }
 }

@@ -1,4 +1,6 @@
 import "./Post.css";
+import { useState } from "react";
+import dimensions from "./imageDimensions.json";
 import Posts from "./Posts/Posts";
 import ProjectGallery from "./Components/ProjectGallery";
 function Projects(prop) {
@@ -72,7 +74,7 @@ function Projects(prop) {
         } else if (item.type === "subtitle") {
           return <ProjectDescriptionSubtitle key={index} item={item} />;
         } else if (item.type === "image") {
-          return <ProjectDescriptionImage key={index} item={item} />;
+          return <ProjectDescriptionImage key={index + item.cont} item={item} />;
         } else if (item.type === "gallery") {
           return (
             <ProjectGallery
@@ -93,10 +95,28 @@ function ProjectDescriptionContent(prop) {
 function ProjectDescriptionSubtitle(prop) {
   return <div className="projectDescriptionSubtitle">{prop.item.cont}</div>;
 }
-function ProjectDescriptionImage(prop) {
+function ProjectDescriptionImage({ item }) {
+  const [hasError, setHasError] = useState(false);
+  const { width, height } = dimensions[item.cont] || { width: 640, height: 360 };
   return (
-    <div className="projectDescriptionImage">
-      <img src={"ProjectPageImage/" + prop.item.cont} alt={prop.item.alt || ""} />
+    <div
+      className="projectDescriptionImage"
+      style={{
+        aspectRatio: `${width} / ${height}`,
+        width: `min(${width}px, ${50 * width / height}vh)`,
+      }}
+    >
+      {hasError ? (
+        <span>{item.alt || "Image unavailable"}</span>
+      ) : (
+        <img
+          src={"ProjectPageImage/" + item.cont}
+          alt={item.alt || ""}
+          width={width}
+          height={height}
+          onError={() => setHasError(true)}
+        />
+      )}
     </div>
   );
 }
